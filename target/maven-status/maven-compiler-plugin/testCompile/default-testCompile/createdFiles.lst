@@ -1,0 +1,9 @@
+com/narca/ui/model/ClientData.class
+com/narca/ui/config/TestConfig.class
+com/narca/ui/driver/DriverFactory.class
+com/narca/ui/pages/BasePage.class
+com/narca/ui/pages/HomePage.class
+com/narca/ui/pages/ClientDataPage.class
+com/narca/ui/tests/BaseUiTest.class
+com/narca/ui/support/TestData.class
+com/narca/ui/pages/QuotingPage.class

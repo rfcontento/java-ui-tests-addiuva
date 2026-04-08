@@ -1,0 +1,15 @@
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/config/TestConfig.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/driver/DriverFactory.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/model/ClientData.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/pages/BasePage.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/pages/ClientDataPage.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/pages/HomePage.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/pages/QuotingPage.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/support/ProductionClientFixtures.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/support/TestData.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/tests/BaseUiTest.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/tests/IdentificationValidationTests.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/tests/PlanSelectionTests.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/tests/ProductionCheckoutReachabilityTests.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/tests/ProductionDataEntryTests.java
+/Users/user/Documents/2026/nArca/java-ui-tests/src/test/java/com/narca/ui/tests/RecurringFlowUiTests.java

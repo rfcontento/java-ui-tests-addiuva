@@ -1,0 +1,22 @@
+-------------------------------------------------------------------------------
+Test set: com.narca.ui.tests.RecurringFlowUiTests
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 50.03 s <<< FAILURE! -- in com.narca.ui.tests.RecurringFlowUiTests
+com.narca.ui.tests.RecurringFlowUiTests.shouldReturnToQuotingFromClientData -- Time elapsed: 36.68 s <<< ERROR!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for url to contain "/product/quoting". Current url: "https://asistencias.addiuva.ec/#/product/client-data" (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.1', revision: '656257d8e9'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '14.6.1', java.version: '17.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: /var/folders/pz/n29hntb10rz...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63118}, goog:processID: 44957, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:63118/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a18484e94f41d9c1ec5df3efa6891d8a
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.narca.ui.pages.BasePage.waitForUrlContains(BasePage.java:62)
+	at com.narca.ui.pages.QuotingPage.waitForLoaded(QuotingPage.java:20)
+	at com.narca.ui.pages.ClientDataPage.goBack(ClientDataPage.java:45)
+	at com.narca.ui.tests.RecurringFlowUiTests.shouldReturnToQuotingFromClientData(RecurringFlowUiTests.java:38)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
